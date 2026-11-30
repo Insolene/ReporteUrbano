@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/icone.png" alt="Ícone do Reporte Urbano" width="120">
+  <img src="C:\Users\gabri\AndroidStudioProjects\ReporteUrbano\docs\icone.png" alt="Ícone do Reporte Urbano" width="120">
 </p>
 
 <h1 align="center">Reporte Urbano</h1>
@@ -45,7 +45,7 @@ curricularização da extensão do curso de Análise e Desenvolvimento de Sistem
 ## Telas
 
 <p align="center">
-  <img src="docs/telas.png" alt="Telas do aplicativo: lista, nova ocorrência e detalhes" width="800">
+  <img src="C:\Users\gabri\AndroidStudioProjects\ReporteUrbano\docs\telas.png" alt="Telas do aplicativo: lista, nova ocorrência e detalhes" width="800">
 </p>
 
 ## Tecnologias
